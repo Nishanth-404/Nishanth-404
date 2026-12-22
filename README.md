@@ -1,33 +1,49 @@
-<p>
-  <a href="https://github.com/pravinraja27">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=pravinraja27&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F185445892%3Fu%3De9fc6353f4cdf7893b37e9476bdcddb94a100120%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=pravinraja27&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F185445892%3Fu%3De9fc6353f4cdf7893b37e9476bdcddb94a100120%26v%3D4&amp;mode=light" alt="pravinraja27 — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
-</p>
+<div align="center">
+
+<img src="assets/spider-banner.svg" alt="Nishanth — Spider themed animated banner" width="100%">
+
+### `Nishanth-404` · Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Nishanth--404-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nishanth-404)
+
+</div>
+
+---
+
+## About Me
+
+- CSE student and software developer
+- Building projects with Java and exploring web and game development
+- Interested in software engineering, problem solving, and learning by building
+
+## Tech Stack
 
 <p>
-  <a href="https://github.com/pravinraja27"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=pravinraja27&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=pravinraja27&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@pravinraja27" height="32"></picture></a>
-  <a href="https://github.com/Pravinraja27/Java-Practice"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=pravinraja27&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Java-Practice&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=pravinraja27&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Java-Practice&amp;mode=light" alt="Java-Practice" height="32"></picture></a>
-  <a href="https://github.com/pravinraja27?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=pravinraja27&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=pravinraja27&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+  <img src="https://skillicons.dev/icons?i=java,cpp,js,html,css,python,git,github,vscode" alt="Tech stack">
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=pravinraja27&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=pravinraja27&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+## Featured Projects
 
-<p>
-  <a href="https://github.com/Pravinraja27/Java-Practice"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=0&amp;r=Java-Practice&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=0&amp;r=Java-Practice&amp;mode=light" alt="Java-Practice" width="49%"></picture></a>&nbsp;<a href="https://github.com/Pravinraja27/customer-intelligence-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=1&amp;r=customer-intelligence-ai&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=1&amp;r=customer-intelligence-ai&amp;mode=light" alt="customer-intelligence-ai" width="49%"></picture></a>
-</p>
+<!-- Replace these links/descriptions with your own best repositories. -->
+| Project | Description |
+|---|---|
+| [WearWise](https://github.com/Nishanth-404) | Dress-code and virtual try-on project |
+| [FinanceFlow](https://github.com/Nishanth-404) | Personal savings and finance tracking app |
+| [Game Development](https://github.com/Nishanth-404) | Platformer game development experiments |
 
-<p>
-  <a href="https://github.com/Pravinraja27/Notice-Board"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=2&amp;r=Notice-Board&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=2&amp;r=Notice-Board&amp;mode=light" alt="Notice-Board" width="49%"></picture></a>&nbsp;<a href="https://github.com/Pravinraja27/seed-it-solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=3&amp;r=seed-it-solutions&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=pravinraja27&amp;skin=blueprint-cad&amp;i=3&amp;r=seed-it-solutions&amp;mode=light" alt="seed-it-solutions" width="49%"></picture></a>
-</p>
+## GitHub Activity
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=pravinraja27&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=pravinraja27&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nishanth-404&show_icons=true&theme=dark&hide_border=true&bg_color=050505&title_color=ffffff&icon_color=dddddd&text_color=aaaaaa" height="165" alt="GitHub stats">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Nishanth-404&theme=dark&hide_border=true&background=050505&ring=ffffff&fire=dddddd&currStreakLabel=ffffff" height="165" alt="GitHub streak">
+</div>
 
-<p>
-  <a href="https://github.com/pravinraja27"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=pravinraja27&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=pravinraja27&amp;skin=blueprint-cad&amp;mode=light" alt="pravinraja27's contribution space shooter" width="100%"></picture></a>
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nishanth-404&bg_color=050505&color=dddddd&line=ffffff&point=aaaaaa&area=true&hide_border=true" width="100%" alt="Contribution graph">
+</div>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pravinraja27">GitSkins</a></sub>
+<div align="center">
+
+**Keep building. Keep learning. Keep crawling forward.**
+
+</div>
